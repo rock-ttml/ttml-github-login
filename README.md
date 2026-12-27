@@ -5,7 +5,7 @@
 
 > `// TTML 修改的 GitHub 设备码登录转发代理，只转发两个端点，不存储任何数据。`
 
-这是 [TTML 修改](https://zjbenjamin.github.io/ttml-xiu-gai/) 一键贡献歌词时用的 GitHub 登录转发代理。浏览器直连 GitHub 设备码接口会碰到 CORS，所以中间加了这一层转发：前端请求先到这里，再由这里转发给 GitHub。
+这是 [TTML 修改](https://rock-ttml.github.io/ttml-editor/) 一键贡献歌词时用的 GitHub 登录转发代理。浏览器直连 GitHub 设备码接口会碰到 CORS，所以中间加了这一层转发：前端请求先到这里，再由这里转发给 GitHub。
 
 ```console
 $ proxy.forward("device/code", "oauth/access_token")
@@ -38,8 +38,8 @@ $ cat netlify.toml
 
 ## 相关链接
 
-- TTML 修改（在线工具）：<https://zjbenjamin.github.io/ttml-xiu-gai/>
-- TTML 修改（仓库）：<https://github.com/zjbenjamin/ttml-xiu-gai>
+- TTML 修改（在线工具）：<https://rock-ttml.github.io/ttml-editor/>
+- TTML 修改（仓库）：<https://github.com/rock-ttml/ttml-editor>
 
 ```console
 $ echo "// 登录只是为了贡献歌词，代理本身不保存任何东西"

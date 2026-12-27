@@ -1,9 +1,15 @@
-const cors = {
-  'Access-Control-Allow-Origin': 'https://zjbenjamin.github.io',
-  'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Accept',
-};
+const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io'];
+function corsHeaders(req) {
+  const origin = req.headers.get('origin');
+  return {
+    'Access-Control-Allow-Origin': ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0],
+    'Access-Control-Allow-Methods': 'POST, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, Accept',
+    'Vary': 'Origin',
+  };
+}
 export default async (req) => {
+  const cors = corsHeaders(req);
   if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
   if (req.method !== 'POST') return new Response('Not found', { status: 404, headers: cors });
   const body = await req.text();
