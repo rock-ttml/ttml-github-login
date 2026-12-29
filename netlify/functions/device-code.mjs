@@ -1,4 +1,4 @@
-const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io'];
+const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io', 'https://developed-fuchsia-a8puvuns.edgeone.dev'];
 function corsHeaders(req) {
   const origin = req.headers.get('origin');
   return {

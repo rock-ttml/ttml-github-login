@@ -2,7 +2,7 @@
 // Access-Control-Allow-Origin (verified 2026-12-18), while /v1/models
 // does. Forwards only the balance paths below, passes the caller's Key
 // through, stores/logs nothing.
-const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io'];
+const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io', 'https://developed-fuchsia-a8puvuns.edgeone.dev'];
 function corsHeaders(req) {
   const origin = req.headers.get('origin');
   return {
