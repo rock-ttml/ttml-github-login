@@ -41,6 +41,7 @@ $ cat netlify.toml
 - TTML 修改（在线工具）：<https://rock-ttml.github.io/ttml-editor/>
 - TTML 修改（仓库）：<https://github.com/rock-ttml/ttml-editor>
 - 歌词仓库：<https://github.com/rock-ttml/ttml-lyrics>
+- AI 学习词库：<https://github.com/rock-ttml/ttml-lexicon>
 - 组织主页：<https://github.com/rock-ttml>
 
 ```console
