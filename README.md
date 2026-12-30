@@ -7,6 +7,7 @@
   <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a>
   <a href="https://github.com/rock-ttml/ttml-lexicon"><img src="assets/nav-lexicon.svg" alt="AI 词库" height="30"></a>
   <a href="https://modelscope.cn/studios/rockdev2003/ttml-editor"><img src="assets/nav-mirror.svg" alt="大陆镜像" height="30"></a>
+  <a href="https://ttml-editor-e07.pages.dev"><img src="assets/nav-cloudflare.svg" alt="Cloudflare 海外入口" title="Cloudflare 海外入口，大陆直连不保证" height="30"></a>
   <a href="https://github.com/rock-ttml"><img src="assets/nav-org.svg" alt="组织主页" height="30"></a>
 </p>
 
@@ -50,6 +51,7 @@ $ cat netlify.toml
 - TTML 修改（仓库）：<https://github.com/rock-ttml/ttml-editor>
 - 歌词仓库：<https://github.com/rock-ttml/ttml-lyrics>
 - AI 学习词库：<https://github.com/rock-ttml/ttml-lexicon> · [词库网页](https://rock-ttml.github.io/ttml-lexicon/)
+- Cloudflare 入口（海外入口，大陆直连不保证）：<https://ttml-editor-e07.pages.dev> · [词库 Cloudflare 入口](https://ttml-lexicon.pages.dev)，两域名已加入登录代理 CORS 白名单
 - 大陆镜像（魔搭）：<https://modelscope.cn/studios/rockdev2003/ttml-editor> · [词库镜像](https://modelscope.cn/studios/rockdev2003/ttml-lexicon)
 - 组织主页：<https://github.com/rock-ttml>
 

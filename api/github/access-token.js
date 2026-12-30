@@ -1,5 +1,5 @@
 export default async function handler(req, res) {
-  const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io', 'https://developed-fuchsia-a8puvuns.edgeone.dev', 'https://modelscope.cn', 'https://rockdev2003-ttml-editor.ms.show', 'https://rockdev2003-ttml-lexicon.ms.show'];
+  const ALLOWED_ORIGINS = ['https://rock-ttml.github.io', 'https://zjbenjamin.github.io', 'https://developed-fuchsia-a8puvuns.edgeone.dev', 'https://modelscope.cn', 'https://rockdev2003-ttml-editor.ms.show', 'https://rockdev2003-ttml-lexicon.ms.show', 'https://ttml-editor-e07.pages.dev', 'https://ttml-lexicon.pages.dev'];
   const origin = req.headers.origin;
   res.setHeader('Access-Control-Allow-Origin', ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0]);
   res.setHeader('Vary', 'Origin');
