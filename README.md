@@ -34,7 +34,23 @@ $ proxy.forward("device/code", "oauth/access_token", "mimo-balance")
 
 ## 部署
 
-部署在 [Netlify](https://www.netlify.com/) 上，使用 Netlify Functions：
+**Cloudflare Worker 优先，Netlify 兜底**（2026-12-30 切换）：前端 `GH_LOGIN_PROXY` 先试 Worker，失败再试 Netlify，任一可用即可登录。
+
+主代理部署在 [Cloudflare Workers](https://workers.dev/) 免费档（每天 10 万次请求）：
+
+```console
+$ ls worker
+DEPLOY.md  src  test  wrangler.toml
+$ cat worker/wrangler.toml
+name = "ttml-github-login"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+workers_dev = true
+# 线上地址 https://ttml-github-login.wzry-qq-vip.workers.dev
+# 端点 /device-code /access-token /mimo-balance，CORS 白名单含 github.io / EdgeOne / 两 pages.dev / 两魔搭 ms.show
+```
+
+兜底保留 [Netlify](https://www.netlify.com/) Functions，入口与函数不删不改：
 
 ```console
 $ ls netlify/functions
@@ -44,6 +60,8 @@ $ cat netlify.toml
   publish = "."
   functions = "netlify/functions"
 ```
+
+MiMo 余额查询前端目前仍走 Netlify；Worker 已备 `/mimo-balance` 端点，待前端切换。
 
 ## 相关链接
 
