@@ -1,6 +1,14 @@
-![ttml-github-login](assets/banner.svg)
+<p align="center"><a href="https://rock-ttml.github.io/ttml-editor/"><img src="https://raw.githubusercontent.com/rock-ttml/ttml-editor/main/assets/logo-rounded.svg?v=2" width="88" alt="TTML Editor"></a></p>
 
-# ttml-github-login
+<h1 align="center">TTML GitHub Login</h1>
+
+<p align="center">
+  <a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/nav-tool.svg" alt="工具站" height="30"></a>
+  <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a>
+  <a href="https://github.com/rock-ttml/ttml-lexicon"><img src="assets/nav-lexicon.svg" alt="AI 词库" height="30"></a>
+  <a href="https://modelscope.cn/studios/rockdev2003/ttml-editor"><img src="assets/nav-mirror.svg" alt="大陆镜像" height="30"></a>
+  <a href="https://github.com/rock-ttml"><img src="assets/nav-org.svg" alt="组织主页" height="30"></a>
+</p>
 
 > `// TTML 修改的 GitHub 设备码登录转发代理，只转发指定端点，不存储任何数据。`
 
@@ -41,7 +49,8 @@ $ cat netlify.toml
 - TTML 修改（在线工具）：<https://rock-ttml.github.io/ttml-editor/>
 - TTML 修改（仓库）：<https://github.com/rock-ttml/ttml-editor>
 - 歌词仓库：<https://github.com/rock-ttml/ttml-lyrics>
-- AI 学习词库：<https://github.com/rock-ttml/ttml-lexicon>
+- AI 学习词库：<https://github.com/rock-ttml/ttml-lexicon> · [词库网页](https://rock-ttml.github.io/ttml-lexicon/)
+- 大陆镜像（魔搭）：<https://modelscope.cn/studios/rockdev2003/ttml-editor> · [词库镜像](https://modelscope.cn/studios/rockdev2003/ttml-lexicon)
 - 组织主页：<https://github.com/rock-ttml>
 
 ```console
